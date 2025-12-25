@@ -125,7 +125,17 @@ Code is correct
 - ❌ Passphrase belongs to a different derivation path
 (rare, but possible)
 ---
+## Why This Recovery Method Is Legitimate
 
+- ✔ Pi uses standard cryptography
+- ✔ BIP-39 checksum massively reduces search space
+- ✔ Wallet address is deterministic
+- ✔ No Pi server involvement
+- ✔ Entirely offline & cryptographic
+
+This is NOT hacking, 
+This is key recovery, just like Bitcoin wallet recovery
+---
 ## Disclaimer
 
 This repository does **not** attempt to:
